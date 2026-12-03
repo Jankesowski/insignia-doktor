@@ -36,6 +36,8 @@ npm run samples   # regeneruje przykładowe pliki OBD (python3)
 
 Otwórz `dist/index.html` w przeglądarce.
 
+**Publikacja (GitHub Pages):** `npm run deploy` — testy, build, commit `dist/`, wysyłka `main` i zawartości `dist/` na gałąź `gh-pages`, z której GitHub Pages serwuje aplikację: https://jankesowski.github.io/insignia-doktor/
+
 **Instalacja na telefonie (PWA):** opublikuj cały folder `dist/` (index.html + sw.js + manifest + ikony) na dowolnym hostingu z https albo uruchom lokalnie `node tools/serve.mjs` (http://localhost:8731). Wtedy w przeglądarce telefonu „Dodaj do ekranu głównego” — aplikacja działa też offline. Otwarta z dysku (`file://`) działa jak zwykła strona, bez instalacji.
 
 ## Struktura
