@@ -1,0 +1,13 @@
+{
+  "name": "insignia-doktor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototyp aplikacji do wstępnej diagnostyki Opel Insignia B 2.0 CDTI AT (dla właściciela, nie mechanika).",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --test tests/*.test.mjs && node build.mjs",
+    "samples": "python3 tools/make_samples.py"
+  },
+  "engines": { "node": ">=20" }
+}

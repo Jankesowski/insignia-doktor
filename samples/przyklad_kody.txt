@@ -1,0 +1,13 @@
+Car Scanner ELM OBD2 — raport błędów
+Pojazd: Opel Insignia B 2.0 CDTI (dane przykładowe)
+Moduł: ECM (silnik)
+P0299-00  Turbocharger/Supercharger "A" Underboost Condition   Status: zapisany
+  Freeze frame (warunki w chwili zapisania kodu):
+    Obroty silnika: 2850 obr/min
+    Prędkość pojazdu: 96 km/h
+    Temperatura płynu chłodzącego: 72 °C
+    Obciążenie silnika: 91 %
+    Ciśnienie w kolektorze dolotowym: 168 kPa
+    Napięcie modułu sterującego: 14,1 V
+P0128     Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)   Status: oczekujący
+P2463     Diesel Particulate Filter Restriction - Soot Accumulation   Status: zapisany
